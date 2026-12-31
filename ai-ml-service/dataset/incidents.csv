@@ -1,0 +1,38 @@
+
+text,category
+"Multiple failed login attempts detected from suspicious IP",BRUTE_FORCE
+"Repeated unsuccessful authentication attempts against admin account",BRUTE_FORCE
+"Password guessing activity detected on login portal",BRUTE_FORCE
+"Several failed SSH login attempts from unknown source",BRUTE_FORCE
+"Repeated login failures followed by successful authentication",BRUTE_FORCE
+"Suspicious password spraying activity across multiple accounts",BRUTE_FORCE
+"Malware detected on employee workstation",MALWARE
+"Ransomware activity detected on company computer",MALWARE
+"Trojan executable found during endpoint security scan",MALWARE
+"Malicious software attempting to modify system files",MALWARE
+"Suspicious process identified as possible malware",MALWARE
+"Endpoint antivirus detected malicious payload",MALWARE
+"Employee received suspicious email requesting password",PHISHING
+"Fake banking login page reported by security team",PHISHING
+"Suspicious email contains malicious attachment",PHISHING
+"Email spoofing detected using company domain",PHISHING
+"Fraudulent email contains a suspicious login link",PHISHING
+"Phishing campaign targeting employee accounts",PHISHING
+"Suspicious network traffic detected by firewall",NETWORK_ATTACK
+"Port scanning activity detected against internal server",NETWORK_ATTACK
+"Possible denial of service attack against web server",NETWORK_ATTACK
+"Unusual traffic pattern detected across network",NETWORK_ATTACK
+"Multiple connection attempts to restricted network ports",NETWORK_ATTACK
+"Possible distributed denial of service activity",NETWORK_ATTACK
+"Unauthorized access detected on administrator account",UNAUTHORIZED_ACCESS
+"User accessed restricted application without permission",UNAUTHORIZED_ACCESS
+"Privilege escalation detected on Linux server",UNAUTHORIZED_ACCESS
+"Unknown user accessed confidential company resources",UNAUTHORIZED_ACCESS
+"Suspicious login to restricted management interface",UNAUTHORIZED_ACCESS
+"Access violation detected in protected database",UNAUTHORIZED_ACCESS
+"Routine system maintenance completed successfully",OTHER
+"CPU utilization increased during scheduled processing",OTHER
+"Database backup completed successfully",OTHER
+"Application server restarted after maintenance",OTHER
+"Network configuration changed by authorized administrator",OTHER
+"System health monitoring detected normal activity",OTHER

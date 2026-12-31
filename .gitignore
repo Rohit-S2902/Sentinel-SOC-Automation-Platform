@@ -1,0 +1,59 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+secrets/
+credentials/
+
+# Java / Spring Boot
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Python
+ai-ml-service/venv/
+ai-ml-service/.venv/
+ai-ml-service/__pycache__/
+ai-ml-service/**/__pycache__/
+ai-ml-service/*.pyc
+ai-ml-service/.pytest_cache/
+ai-ml-service/.mypy_cache/
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Local database backups
+*.sql
+*.dump
+*.backup
+
+# Local IDE settings
+.vscode/
